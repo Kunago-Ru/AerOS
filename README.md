@@ -13,7 +13,7 @@
 
 * Custom QuickShell / QML Shell: Hardware-accelerated Wayland interface with smooth animations, weather-driven wallpaper carousels, and dynamic Matugen color theming.
 * Melancholic & Liminal Aesthetic: Curated lonely landscapes, ambient soundscapes, and lore-style onboarding experience.
-* AeroMind Engine (Local AI): Built-in local LLM orchestration with intelligent VRAM management.
+* AeroMind Engine (Local AI): Built-in local LLM orchestration with intelligent VRAM management (planned for v0.3).
 * **Hardware Optimization Suite (aeros-*):**
   * Automatic hardware-tier detection for safe overclocking and undervolting.
   * Custom monitor refresh rate overclocking utility (aeros-hz-oc).
